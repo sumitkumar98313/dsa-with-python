@@ -3,7 +3,7 @@
 > Daily DSA practice in Python | 1-2 problems every day
 
 ![GitHub last commit](https://img.shields.io/github/last-commit/sumitkumar98313/dsa-with-python)
-![Problems Solved](https://img.shields.io/badge/Problems%20Solved-70-brightgreen)
+![Problems Solved](https://img.shields.io/badge/Problems%20Solved-72-brightgreen)
 
 ## Structure
 
@@ -94,6 +94,8 @@ solutions/
 | 68  | Word Break                                         | Dynamic Programming | Medium     | [Link](solutions/dynamic_programming/word_break.py)                     |
 | 69  | Maximum Product Subarray                           | Dynamic Programming | Medium     | [Link](solutions/dynamic_programming/max_product_subarray.py)           |
 | 70  | Decode Ways                                        | Dynamic Programming | Medium     | [Link](solutions/dynamic_programming/decode_ways.py)                    |
+| 71  | Counting Bits                                      | Dynamic Programming | Easy       | [Link](solutions/dynamic_programming/counting_bits.py)                  |
+| 72  | House Robber II                                    | Dynamic Programming | Medium     | [Link](solutions/dynamic_programming/house_robber_ii.py)                |
 
 ## How I Practice
 
