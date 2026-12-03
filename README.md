@@ -3,7 +3,7 @@
 > Daily DSA practice in Python | 1-2 problems every day
 
 ![GitHub last commit](https://img.shields.io/github/last-commit/sumitkumar98313/dsa-with-python)
-![Problems Solved](https://img.shields.io/badge/Problems%20Solved-72-brightgreen)
+![Problems Solved](https://img.shields.io/badge/Problems%20Solved-78-brightgreen)
 
 ## Structure
 
@@ -96,6 +96,12 @@ solutions/
 | 70  | Decode Ways                                        | Dynamic Programming | Medium     | [Link](solutions/dynamic_programming/decode_ways.py)                    |
 | 71  | Counting Bits                                      | Dynamic Programming | Easy       | [Link](solutions/dynamic_programming/counting_bits.py)                  |
 | 72  | House Robber II                                    | Dynamic Programming | Medium     | [Link](solutions/dynamic_programming/house_robber_ii.py)                |
+| 73  | Sort an Array                                      | Sorting             | Medium     | [Link](solutions/sorting/sort_array.py)                                 |
+| 74  | Merge Intervals                                    | Sorting             | Medium     | [Link](solutions/sorting/merge_intervals.py)                            |
+| 75  | Sort Colors                                        | Sorting             | Medium     | [Link](solutions/sorting/sort_colors.py)                                |
+| 76  | Kth Largest Element in an Array                    | Sorting             | Medium     | [Link](solutions/sorting/kth_largest_element.py)                        |
+| 77  | Product of Array Except Self                       | Arrays              | Medium     | [Link](solutions/arrays/product_of_array_except_self.py)                |
+| 78  | Group Anagrams                                     | Strings             | Medium     | [Link](solutions/strings/group_anagrams.py)                             |
 
 ## How I Practice
 
